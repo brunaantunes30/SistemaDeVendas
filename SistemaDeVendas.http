@@ -1,0 +1,6 @@
+@SistemaDeVendas_HostAddress = http://localhost:5098
+
+GET {{SistemaDeVendas_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
